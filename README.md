@@ -61,6 +61,26 @@ where $Q$ is the volumetric flow rate in $\text{m}^3/\text{h}$ ($Q_{\text{L/min}
 
 ---
 
+## Experimental Results
+
+### Static Characterization (Unidirectional Sweep)
+The sample dataset included in [`data/valve_characterization_data.csv`](data/valve_characterization_data.csv) contains a **unidirectional return (closing) sweep** ($108^\circ \rightarrow 0^\circ$) recorded on the hydraulic test bench. Because this specific file covers only a single sweep direction, it is intended to reproduce the static characterization curves via `analysis/static_plots.py` and does not include a full bidirectional hysteresis loop.
+
+<p align="center">
+  <img src="assets/static_characterization.png" alt="Static Valve Characterization Curves" width="750"/>
+  <br>
+  <em>Static characterization generated from the included unidirectional closing sweep (0°–108°): installed flow rate, inherent flow coefficient (Kv), upstream line pressure, and differential pressure.</em>
+</p>
+
+### Bidirectional Hysteresis Analysis
+From a separate full-cycle bidirectional sweep (forward closing vs. return opening), the dashboard isolates the mechanical backlash and stem dead-band of the proportional valve across both volumetric flow rate ($Q_1$) and line pressure ($P_1$):
+
+<p align="center">
+  <img src="assets/hysteresis_loop.png" alt="Proportional Valve Hysteresis Analysis" width="750"/>
+  <br>
+  <em>Bidirectional sweep illustrating mechanical hysteresis between forward (closing) and return (opening) regimes in flow rate (Q1) and line pressure (P1).</em>
+</p>
+
 ## Context & Acknowledgments
 
 Developed during undergraduate research activities at **GIMSCOP** (Group of Modeling, Simulation, Control and Optimization of Processes) at the **Federal University of Rio Grande do Sul (UFRGS)**.
